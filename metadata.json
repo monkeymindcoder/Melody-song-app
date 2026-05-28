@@ -1,0 +1,6 @@
+{
+  "name": "Melody",
+  "description": "An offline MP3 song player and library manager with a clean, minimal light green UI and dark mode support.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
